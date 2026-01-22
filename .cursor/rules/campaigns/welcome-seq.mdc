@@ -1,0 +1,332 @@
+---
+description: Welcome Sequence
+agentRequested: true
+---
+# Email #1
+
+## Timing: 0 day
+
+## Subj: [Email #1 of 4] I do this email thing differently (explanation...)
+
+Hey {% if subscriber.first_name != null %} {{ subscriber.first_name | downcase | capitalize }}{% endif %},
+
+{% if subscriber.tags contains "Send - Ad - Blueprint" %}So pumped you grabbed the Blueprint and Checklist. Just in case though, ​here it is again​. 
+
+If that's all you needed, feel free to ​unsub here​. Otherwise, over the next few days, you'll see how the checklist and engaging email subs comes together.
+...
+..
+.
+great, you're still here...
+
+{% endif %}If I told my son you joined my list, he'd do his "excited dance." He does it anytime me or my wife are excited about something. I'm truly pumped you're here!
+
+You've joined a community of creators and online business owners looking to build better engagement and sell more stuff with email.
+
+I'm super excited to help, so here's what you can expect from me:
+
+1. Frequency of Emails - 6 times per week. Now before your jaw hits the floor 😱, you can always change your preferences in the bottom of every email and reduce it to weekly.
+
+Monday-Friday will be a short (2-3 minutes read time), fun email with a tip, story, idea, or strategy to help you get more from email marketing.
+
+The weekend email will be a longer (only 3-4 minute read time) that along with a lesson, it shares a few articles, resources, and tutorials. 
+
+You can unsubscribe at any point, but who wouldn't want a dose of what's working in today's market?
+
+2. YouTube - You'll find tutorials on ConvertKit, tips and strategies for your email marketing, and ways to use other tools to automate your email and marketing. [​Check out the channel​.](https://www.youtube.com/channel/UCo89mLJL5fdmEY5P9ADLlnQ?sub_confirmation=1)
+
+3. Socials - Right now, I'm not a huge fan of many social platforms, but I'm mostly likely found on ​[𝕏/Twitter](https://x.com/rezzz)​ or ​[LinkedIn](https://linkedin.com/in/jresnick)​. Come follow me and say hello 👋🏻.
+
+{% if subscriber.client_stage == "current" %}I'll spare you the barrage of the weekly emails though until a more appropriate time. If however you'd like to be included on them right now, hit reply and let me know.
+
+But you'll notice the subject line says there will be 4 emails. This is true. Over the next 4 days you'll get a short email from me along with your onboarding emails for our project together.
+
+{% endif %}And while I'm excited you are here, I'd love to hear what would be *your dream* outcome from your email marketing. 
+
+When I started my business it was to build time freedom into my life.
+
+Which meant I needed to build a sustainable business that brought in the right kinds of people who would become customers.
+
+But I also wanted to get to know, have conversations with, and learn how I could help really cool and fun people with a similar goals as me.
+
+For some it's time. For others it's sales. And for others it's a combination.
+
+So, if that sounds like you and you want to grow a list of engaged subscribers ready to hear what you can do to help...
+
+Reply to this email with the secret word "Evergreen."
+
+(There may be a surprise in it for you 😉).
+
+I'm a bit obsessed with sharing what's working with email marketing.
+
+I do think about it a little differently, though, than most...
+
+I might even pull out the soapbox from time to time.
+
+Most marketers have one strategy, and that's to build a massive list and then hammer them with offers until they buy or unsubscribe.
+
+It pains me to even write those words.
+
+BUT this email is getting long (and remember I promised you short ones), so I'll drop you an email to show you my approach tomorrow.
+
+Watch out for it. The subject will be, "If email isn't about getting more subscribers...?"
+
+Speak tomorrow,
+- Jason "Evergreen" Resnick
+
+
+P.S. Hit reply with the secret word and get a something back that'll help your emails get delivered and opened.
+
+# Email #2
+
+## Timing: 1 day
+
+## Subj: [Email #2 of 4] If email isn't about getting more subscribers...?
+
+Hi {% if subscriber.first_name != null %} {{ subscriber.first_name | downcase | capitalize }}{% endif %},
+
+{% if subscriber.nk_email_freq == "weekly" %}I see you selected to receive Evergreen weekly, and you will, I promise ✌️. The next few emails, though, will be delivered daily. That's why I included in the subject how many so you know. Then once this has ended, you'll receive Evergreen on a weekly basis. Thank you for your attention and patience.
+-----
+{% endif %}As I 'threatened' yesterday, I might get up on my soapbox here, {{ subscriber.first_name }}.
+
+A client described his business as:
+
+"Getting as many people into the list from ads as possible and then show them an offer to buy. Rinse and repeat for different offers."
+
+UGH, 2015 just called and wants their marketing back!
+
+That doesn’t fly anymore for you or your customers.
+
+Maybe…just maybe it was feasible for some with a business that has a ton of money and an offer that converted at 50%, but now:
+ - Conversion on ad traffic is getting harder and harder.
+ - Customers demand a unique and useful experience.
+ - Subscribers want to be treated as individuals.
+
+So, that’s why I do things a bit differently, and only give you what you need to succeed.
+
+Got 30 seconds to spare? [​Share with me a bit about you and your business](https://nurturekit.co/tell-me-about-yourself)​, I'll return you with the best content aligned to help you succeed.
+
+My philosophy and what's worked best with customers is...
+
+When you treat your email list like humans, 
+amazing transformations happen.
+
+I’ve been a web developer since the late 90s and passionate about data AND selling online. (Yes, I admit it).
+
+Since 2016, I've used email marketing and automation in a very different way.
+
+I learned a LOT in the last 20+ years selling online about customer behavior and I want to share it all with you.
+
+You'll see how the data and customer behavior together, using email and automation, creates a unique experience and puts the odds back in your favor which stops email marketing from being just “a numbers game.”
+
+Now before you think this is too complicated, it's simply sending your subscribers email campaigns that are meant to understand their motivation and immediate goals better so that they are helped quickly and you convert like crazy. 
+
+This approach is perfect for a few reasons:
+1. Your emails stand out.
+2. You build a tribe of fans.
+3. You have a system on autopilot.
+4. You make more from a smaller list.
+5. You engage with your list, and they love it.
+6. You understand your fans and then feel it.
+7. You get to live life not tied to writing emails.
+
+If all this ^^^ sounds like it’s right up your alley, then you’re in the right place, and you are going to love what I’ve got coming up.
+
+So, what’s next?
+
+**[​Mind taking 30 seconds and share a little bit about yourself?](https://nurturekit.co/tell-me-about-yourself)**​ (as a bonus you'll see a funny video too 🤣)
+Tomorrow, I will share the "Personal Shopper" mentality to get better conversions from your email list (even if it's small).
+
+- Jason "Do It Differently" Resnick
+
+
+P.S. It really does mean the world that you're here, and I'd love to know **what do you sell?** Hit reply and let me know.
+
+# Email #3
+
+## Timing: 1 day
+
+## Subj: [Email #3 of 4] Be your subscriber's Personal Shopper
+
+{% if subscriber.nk_email_freq == "weekly" %}I see you selected to receive Evergreen weekly, and you will, I promise ✌️. The next two emails, today and tomorrow, will be back-to-back days. That's why I included in the subject how many so you know. Then once this has ended, you'll receive Evergreen on a weekly basis. Thank you for your attention and patience.
+-----
+{% endif %}I never had a massive email list{% if subscriber.first_name != null %}, {{ subscriber.first_name | downcase | capitalize }}{% endif %}.
+
+Maybe it's because I didn't focus on growing my own until 2015-ish. 
+
+Or that I don't enjoy spending a ton of time on social media.
+
+That's why I got really good at email marketing and automation, tbh.
+
+Social media is great for creating awareness. Don't get me wrong.
+
+But nothing beats email when it comes to engaging your audience and converting into sales.
+
+You can't pay your bills with 'Likes' and people on your email list who don't open any emails...
+...and until you get those subscribers to open your emails, you won't make any sales.
+
+Ads are great for getting new subscribers on your list. But if they sit there on your list only getting your weekly email about your new content, they'll unsubscribe as fast as you paid for them.
+
+Imagine this...
+
+Picture yourself walking into a nice clothing store looking for something to wear to a wedding and a salesperson says "Hello," with a welcoming smile on their face.
+
+As you browse around for a few minutes, another person asks if you need any help. You reply, "just looking, thanks."
+
+That's like your lead magnet or welcome sequence. You welcome your subscribers and offer them immediate help with something. 
+
+Then you find something you like and try it on.
+
+The salesperson asks you about the event you are attending, who it's for, when the event is, and your favorite color.
+
+That's like the segmentation of your list based on clicks and replies from your emails.
+
+A tailor comes out to help you size your selection to fit perfectly. While the salesperson shows you some other accessories that go well with what you picked out, because you didn't even think about the socks and tie or the handbag and belt. That's the link in an email to your product.
+
+Everything matches perfectly together.
+
+Not overdressed. Not underdressed.
+
+And thanks to the salesperson, you now have everything in hand to look amazing.
+{% if subscriber.first_name != null %}As you walk to the register, the cashier says...
+"Hope you have an amazing time at your sister's wedding, {{ subscriber.first_name | downcase | capitalize }}!"{% else %}As you walk to the register, the cashier greets you by your name and says, "Hope you have an amazing time at your sister's wedding!"{% endif %}
+
+That's your pitch sequence + upsells with everything the subscriber needs.
+
+They are ready to become a customer for life because you took such care and interest in them.
+
+In this story, your intent was to find something to wear to a wedding. But because it was your sister's, you're motivated to look a bit more special because she's important to you.
+
+That's where the money is, right there 👆.
+
+Your subscribers want your products because you can speak their language, know their next steps before they do, and come back for more.
+
+They get to their desired state through the unique experience you've made for them.
+
+You get to build deep, meaningful, and personal relationships with everyone on your list...
+
+...and your emails are always a tap away on their phone, not pushed aside in some algorithm next to distractions, dumpster fires, and shadow bans.
+
+{% if subscriber.nk_list_size == null %}[​Tell me where you are by answering these quick 4 questions and I'll create the experience for you.​](https://nurturekit.co/tell-me-about-yourself){% endif %}
+
+Once I understood this, I made a BIG shift in how I send email to get better results.
+
+I'll tell you what that is tomorrow.
+
+It is controversial, though, and you're going to fight me on it (everyone does at first)... but hear me out, ok?
+Until tomorrow,
+
+- Jason "The Personal Shopper" Resnick
+
+
+{% if subscriber.nk_list_size == null %}P.S. I'm really grateful you read my emails.
+Like, truly, I mean that.
+In return of that, I want to be sure to deliver the best content, advice, and tips I can for you. 
+[​By taking 30 seconds to answer these 4 questions, I'll deliver that experience for you.](https://nurturekit.co/tell-me-about-yourself)​{% endif %}
+
+# Email #4
+
+## Timing: 1 day
+
+## Subj: [Email #4 of 4] Ask your subscribers...
+
+Hey {% if subscriber.first_name != null %} {{ subscriber.first_name | downcase | capitalize }}{% endif %},
+{% if subscriber.nk_email_freq == "weekly" %}I see you selected to receive Evergreen weekly, and you will, I promise ✌️. Today is your final daily email. Thank you for your attention and patience.
+-----
+{% endif %}I know it's controversial.
+
+I know it's scary.
+
+But if you take one piece of advice from me, then I want it to be this...
+
+Ask your subscribers, better yet your customers, why they want what you are selling.
+
+And don't accept answers like "get more members" or "look good".
+
+Go deeper.
+
+Today's email will be a bit longer than normal, but I promise you a gift if you stick around to the end.
+
+The answers you're looking for are "double members because then that'll give us enough runway to hit goals to hire more and step away for a vacation in the next 6 months" or "I have my sister's wedding in the spring and want to look amazing for her photos."
+
+When you do this, you'll get the emotionally charged words they use that are the motivation behind their intent.
+
+When you understand their motivation, you'll increase conversions on any emails that echo their emotions back to them.
+
+These emotions allow you to make sales faster and with a smaller list because you are segmenting based on intent and motivation.
+
+(As long as you do it the way that I'm going to teach you).
+
+You'll feel awkward at first.
+
+You'll dread the thought of all the replies you'll get (or don't get).
+
+You may even be afraid of pissing them off by asking them too much.
+
+Everyone, including me, does when you first start, so I get what you're feeling.
+
+I've asked customers the same questions over and over again, in different ways.
+
+A combination of knowing the intent (i.e., the action) and the motivation (i.e., the emotion) increases conversions and outperforms the endless line of pitch emails every time.
+
+Here's why:
+YOU echo back their own emotions, and they feel you understand them.
+
+YOU write subject lines and email content so much easier.
+
+YOU aren't saying the same thing to everyone. It's unique to them even if it's all in the same email.
+
+YOU spend less time on the creation hamster wheel.
+
+YOUR subscribers love your emails because they get value personalized to them.
+
+Emily of [​Emily's Notebook](https://emilysnotebook.co.uk/)​ was tired of the hamster wheel and having to figure out what email campaign would inspire her subscribers to buy.
+
+Emily's audience is highly engaged in her free live events, but she was unsure about transitioning them into a paid membership and one-off courses.
+
+She and I worked together to do something people said couldn't be done, convert new subscribers into a subscription.
+
+After a year, she went from zero to almost 500 paying members and her welcome sequence is the main driver of paying members.
+
+Ian McIntosh and Jeffrey Kunde, Grammy-nominated producers and founders of [​theguitarinstitute.co​](http://theguitarinstitute.co/), have a fantastic membership and courses to help people learn guitar.
+
+They did well with attracting plenty of cold, paid traffic but wanted to serve their audience more and get more of a return on their ad spend.
+
+I helped them develop questions and sprinkle links throughout a nurture sequence so that the subscriber's behavior would record their intent and motivation. 
+
+Then a subscriber would get a sequence written uniquely for them.
+
+Ian and Jeffrey got almost 4X more conversions from this nurture sequence than from ads.
+
+Both of these work because of asking, listening to and giving back what subscribers want.
+
+I can't tell you how many times I hear how people spend BIG money on ads to drop those new subscribers into their welcome sequence and weekly broadcast emails. Then ask, "how do I get more conversions?"
+
+That's why I ask subscribers.
+
+It doesn't take long. In the case of Ian and Jeffrey, it was a 26-day sequence. 
+
+[​For Emily, it's 8 days​.](https://nurturekit.co/awesome-clients/)
+
+Asking and showing relevant content to your subscribers shows that you genuinely understand them and build immediate trust.
+
+The upside is that you get a better return on your ad spend over time when using this alongside ads.
+
+And if ads aren't your thing, your building sustainability in the business while learning how to best serve your subscribers.
+
+Many online business owners are reluctant at first to ask. 
+
+Still, once you know your subscribers' motivations, they are incredibly pleased with how easy everything else falls into place AND the results they get.
+
+Based on the knowledge that your email automation is gathering up about your subscribers, you can create multiple pitch sequences for the same product.
+
+I'll share more on that in an upcoming email since I promised to keep these short.
+
+Now as for your gift, please think of the types of emotional triggers you believe your customers have on why they buy from you and write them down. 
+
+If you reply with 3 of them, I'll send back some subject lines you can use.
+
+- Jason "Always Asking" Resnick
+
+
+{% if subscriber.nk_list_size == null %}​P.S. Now that you've heard what I'm about when it comes to email, ​[what are you up to?](https://nurturekit.co/tell-me-about-yourself)​{% endif %}
+

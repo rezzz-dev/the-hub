@@ -1,0 +1,319 @@
+---
+alwaysApply: true
+---
+
+# Content Type Specifications & File Organization
+
+## File Organization System
+
+Content is organized by platform in separate directories:
+
+```
+Jason/drafts/
+├── linkedin/          # LinkedIn-specific posts
+├── twitter/           # X/Twitter posts  
+├── bluesky/           # Bluesky posts
+├── substack/          # Substack Notes
+├── newsletters/       # Email newsletters
+└── blog-posts/        # Long-form blog content
+```
+
+### File Naming Convention
+Use this format for all platform files:
+`YYYY-MM-DD-content-topic-description.md`
+
+Example: `2025-07-21-sticky-note-method-posts.md`
+
+## Content Creation Process
+
+For each piece of content, create separate files for each platform following these specifications:
+
+### 1. Create Core Content First
+Start with your newsletter or main content piece in `newsletters/`
+
+### 2. Adapt to Platform Files
+Extract and adapt content into platform-specific files:
+- `linkedin/YYYY-MM-DD-topic.md` 
+- `twitter/YYYY-MM-DD-topic.md`
+- `bluesky/YYYY-MM-DD-topic.md`
+- `substack/YYYY-MM-DD-topic.md`
+
+### 3. Use Psychological Trigger System
+For each platform, create multiple versions using these triggers:
+- **Confirmation Bias** (reinforcing existing beliefs)
+- **Negativity Bias** (highlighting problems/solutions)
+- **Ambition vs Anxiety** (balancing opportunity/risk)
+- **Familiarity Bias** (connecting to common experiences)
+- **Push** (direct call to action)
+- **Pull** (creating curiosity)
+- **NY-Style** (blunt, straightforward, no-nonsense)
+
+## Platform-Specific Requirements
+
+### Email/Newsletter (`newsletters/` directory)
+
+**Format Requirements:**
+- **Length**: 300-600 words (2-4 minute read time)
+- **Structure**: Hook → Story → Lesson → Action (Core Framework)
+- **Paragraphs**: 1-3 sentences each for mobile readability
+- **Subject Lines**: 35-45 characters optimal
+- **Personal touch**: Use merge tags for first names when appropriate
+
+**Email Structure Framework:**
+
+1. **Hook (First 2-3 sentences)**
+   - Personal story or relatable observation
+   - Surprising insight or question
+   - Reference to current events or family moments
+   - Create immediate engagement
+
+2. **Story (Build Connection)**
+   - Family moments (TJ and Lucas stories age-appropriate)
+   - Business experiences or client examples
+   - Everyday situations that teach lessons
+   - Technical concepts explained through analogies
+
+3. **Lesson (The Value)**
+   - Clear business insight or principle
+   - Technical tips explained in plain English
+   - Framework or system that readers can implement
+   - Connection between story and actionable advice
+
+4. **Action (Next Step)**
+   - Specific implementation guidance
+   - Product mention when relevant (not always)
+   - Question to encourage replies
+   - Clear value-driven call-to-action
+
+**Subject Line Guidelines:**
+- Keep under 45 characters for mobile optimization
+- Include personal pronouns ("your", "my", "I")
+- Create curiosity without being clickbait-y
+
+**Personalization Elements:**
+- Always use `{{ subscriber.first_name }}` when available
+- Reference `{{ subscriber.current_esp }}` for platform-specific advice
+- Include `{{ subscriber.list_goal }}` for targeted content
+- Segment-specific advice using `{{ subscriber.nk_ident_singular }}`
+- Fallback content for missing personalization data
+
+**Best Practices:**
+- Keep emails mobile-optimized (55% read on mobile)
+- Always sign off with playful middle name format
+- Include P.S. lines for additional thoughts or softer CTAs
+- Focus on replies as key engagement metric
+
+**File Format:**
+```markdown
+# Email Newsletter - [Topic Description]
+*Draft: YYYY-MM-DD*
+*Target: [audience segment if specific]*
+
+## Subject Line Options
+1. [Option 1 - under 45 characters]
+2. [Option 2 - question format]
+3. [Option 3 - story hook]
+
+## Email Content
+
+Hey{% if subscriber.first_name != null %} {{ subscriber.first_name | downcase | capitalize }}{% endif %},
+
+[Hook - personal story or observation]
+
+[Story development - 2-3 paragraphs]
+
+[Lesson/insight - clear value]
+
+[Action/next step - specific guidance]
+
+[Product mention if relevant]
+
+- Jason "[Playful Middle Name]" Resnick
+
+P.S. [Additional thought or softer CTA]
+```
+
+### LinkedIn Posts (`linkedin/` directory)
+
+**Format Requirements:**
+- **Length**: 400-1,500 characters (optimal: ~1,000)
+- **Structure**: Hook → Context → Value → Call-to-action
+- **Paragraphs**: 1-2 sentences each, with line breaks
+- **No Hashtags**
+- Professional but conversational
+- Structured for skimmability
+
+**Hook Guidelines:**
+- Focus on the first three lines of text, including spaces
+- LinkedIn cuts off preview at this point
+- Make hooks always one-liners
+- Focus on visual formatting and readability
+
+**Best Practices:**
+- Start with compelling first line (visible without "see more")
+- Use industry-specific language and terminology
+- Include professional insights and lessons learned
+- Tag relevant people/companies when appropriate
+- End with power statement that makes reader want to do more
+- CTA: "Follow for more [topic] insights"
+
+**File Format:**
+```markdown
+# LinkedIn Posts - [Topic Description]
+*Based on: [source-file].md*
+*Following 030-content-formats.mdc specifications*
+
+## LinkedIn Versions
+
+```linkedin: confirmation_bias
+[Content here following character limits]
+```
+
+```linkedin: negativity_bias
+[Content here]
+```
+
+[Continue with all psychological triggers]
+```
+
+### X/Twitter Posts (`twitter/` directory)
+
+**Format Requirements:**
+- **Length**: 280 characters max
+- **Structure**: Hook → Value/Insight → Optional CTA
+- **No Hashtags**
+- Use line breaks for readability
+- One clear CTA
+
+**Best Practices:**
+- Lead with strong hooks or questions
+- Use specific numbers and data points
+- Engage with replies quickly
+- Use threads for storytelling
+- CTA: "Link in bio"
+
+**File Format:**
+```markdown
+# Twitter/X Posts - [Topic Description]
+*Based on: [source-file].md*
+*Following 030-content-formats.mdc specifications*
+
+## X/Twitter Versions
+
+```twitter: confirmation_bias
+[Content here within 280 characters]
+```
+
+```twitter: negativity_bias
+[Content here]
+```
+
+[Continue with all psychological triggers]
+```
+
+### Bluesky Posts (`bluesky/` directory)
+
+**Format Requirements:**
+- **Length**: 250 characters max (shorter than Twitter)
+- **Structure**: Hook → Insight → CTA
+- **Focus**: Pure organic reach
+- Clean formatting
+- Direct CTAs
+
+**Best Practices:**
+- More concise than X/Twitter
+- Focus on authentic engagement
+- Less corporate than LinkedIn
+- Keep posts tight and punchy
+- CTA: "Check my profile for the newsletter"
+
+**File Format:**
+```markdown
+# Bluesky Posts - [Topic Description]
+*Based on: [source-file].md*
+*Following 030-content-formats.mdc specifications*
+
+## Bluesky Version
+
+```bluesky: universal
+[Content here within character limits]
+```
+```
+
+### Substack Notes (`substack/` directory)
+
+**Format Requirements:**
+- **Length**: 260 characters max
+- **Structure**: Hook → Quick insight → CTA
+- **Focus**: Drive newsletter subscriptions
+
+**Best Practices:**
+- Very concise
+- Focus on newsletter value
+- Clear subscription CTA
+- CTA: "Newsletter in profile"
+
+**File Format:**
+```markdown
+# Substack Posts - [Topic Description]
+*Based on: [source-file].md*
+*Following 030-content-formats.mdc specifications*
+
+## Substack Note Version
+
+```substack_note: universal
+[Content here within 260 characters]
+```
+```
+
+## Content Creation Workflow
+
+### Step 1: Content Planning
+1. Write main content (newsletter/blog post)
+2. Identify key messages for social adaptation
+3. Determine psychological triggers that best fit the content
+
+### Step 2: Platform Adaptation
+1. Create separate file for each platform
+2. Adapt content using psychological trigger framework
+3. Ensure platform-specific character limits
+4. Include appropriate CTAs for each platform
+
+### Step 3: File Organization
+1. Use consistent naming convention
+2. Reference source file in each adaptation
+3. Follow psychological trigger labeling system
+4. Include format specification reference
+
+## Key Principles
+
+- **Never request replies** unless strategically necessary
+- **Focus on driving email list growth** as primary goal
+- **Maintain authenticity** across all versions
+- **Use data when available** to support points
+- **Keep personal stories relatable** and relevant
+- **Avoid guru/bro-marketing language** completely
+
+## Quality Checklist
+
+Before finalizing platform content:
+- [ ] Character limits respected for each platform
+- [ ] Psychological triggers properly implemented
+- [ ] Platform-appropriate CTAs included
+- [ ] File naming convention followed
+- [ ] Source content referenced
+- [ ] Authentic voice maintained
+- [ ] Clear value proposition included
+
+For email content specifically:
+- [ ] Hook → Story → Lesson → Action structure followed
+- [ ] Subject line under 45 characters
+- [ ] Mobile-optimized paragraph length
+- [ ] Personalization merge tags included where appropriate
+- [ ] Signature line with playful middle name
+- [ ] P.S. line included for additional engagement
+
+---
+
+*This system ensures consistent, platform-optimized content that maximizes engagement while maintaining your authentic voice and message consistency.*
+# Content Type Specifications & File Organization
