@@ -15,7 +15,7 @@ A comprehensive system for creating, managing, and tracking content across multi
 ```
 .
 ├── .cursor/rules/           # AI assistant configuration and style guides
-├── Jason/
+├── YOURNAME/
 │   ├── drafts/             # Content drafts organized by platform
 │   │   ├── newsletters/    # Email newsletters
 │   │   ├── linkedin/       # LinkedIn posts
@@ -55,18 +55,18 @@ Automatically tracks published content with performance metrics.
 ### 1. Email Newsletter Creation
 - Use established frameworks (e.g., "Make the Impossible Obvious")
 - Apply voice and style guidelines from `.cursor/rules/`
-- Save to `Jason/drafts/newsletters/YYYY-MM-DD-topic.md`
+- Save to `YOURNAME/drafts/newsletters/YYYY-MM-DD-topic.md`
 
 ### 2. Social Media Adaptation
 - Generate platform-specific versions using psychological triggers
 - Maintain voice consistency across platforms
-- Save to respective platform folders in `Jason/drafts/`
+- Save to respective platform folders in `YOURNAME/drafts/`
 
 ### 3. Publishing & Tracking
 - Post content on platforms
 - Tell AI assistant about publication (e.g., "I posted the push version on LinkedIn")
 - System automatically tracks with `simple_publish.sh`
-- Performance data saved to `Jason/content/[platform]/posted/`
+- Performance data saved to `YOURNAME/content/[platform]/posted/`
 
 ## 🎯 Content Frameworks
 
@@ -93,7 +93,7 @@ Each published post is tracked with:
 - **Date/time** published
 - **Content topic** for categorization
 
-**Performance log:** `Jason/content/performance-tracking/published-posts.log`
+**Performance log:** `YOURNAME/content/performance-tracking/published-posts.log`
 
 ## 🎨 Voice & Style
 
@@ -115,7 +115,7 @@ System supports tracking:
 
 1. **Clone repository** to your content management folder
 2. **Update voice guides** in `.cursor/rules/` with your style
-3. **Customize folder structure** under your name instead of "Jason/"
+3. **Customize folder structure** under your name instead of "YOURNAME/"
 4. **Configure AI assistant** to follow the workflow rules
 5. **Test publishing script** with a sample post
 

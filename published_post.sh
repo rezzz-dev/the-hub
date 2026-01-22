@@ -28,16 +28,16 @@ echo "🔄 Syncing file system..."
 sync
 
 # Create content directories if they don't exist
-mkdir -p "Jason/content/$PLATFORM/posted"
-mkdir -p "Jason/content/performance-tracking"
+mkdir -p "YOURNAME/content/$PLATFORM/posted"
+mkdir -p "YOURNAME/content/performance-tracking"
 
 # Find the source file
-SOURCE_FILE="Jason/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC-social.md"
+SOURCE_FILE="YOURNAME/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC-social.md"
 
 if [ ! -f "$SOURCE_FILE" ]; then
     echo "❌ Source file not found: $SOURCE_FILE"
     echo "Looking for files with similar names..."
-    find Jason/drafts/$PLATFORM -name "*$CONTENT_TOPIC*" -type f
+    find YOURNAME/drafts/$PLATFORM -name "*$CONTENT_TOPIC*" -type f
     exit 1
 fi
 
@@ -64,7 +64,7 @@ if [ -z "$POST_CONTENT" ]; then
 fi
 
 # Create the published post file
-PUBLISHED_FILE="Jason/content/$PLATFORM/posted/$DATE-$TRIGGER-$CONTENT_TOPIC.md"
+PUBLISHED_FILE="YOURNAME/content/$PLATFORM/posted/$DATE-$TRIGGER-$CONTENT_TOPIC.md"
 
 cat > "$PUBLISHED_FILE" << EOF
 # Published Post - $PLATFORM
@@ -112,7 +112,7 @@ if [[ $REMOVE_FROM_DRAFTS =~ ^[Yy]$ ]]; then
 fi
 
 # Add to performance tracking log
-TRACKING_FILE="Jason/content/performance-tracking/published-posts.log"
+TRACKING_FILE="YOURNAME/content/performance-tracking/published-posts.log"
 echo "$DATE,$PLATFORM,$TRIGGER,$CONTENT_TOPIC,$ENGAGEMENT_NOTES" >> "$TRACKING_FILE"
 
 echo ""

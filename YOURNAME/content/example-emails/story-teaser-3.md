@@ -32,6 +32,6 @@ It's called the "Hold or Fold" method, and it's saved me from more bad decisions
 
 More on that tomorrow.
 
-Jason "Rookie Card" Resnick
+YOURNAME "Rookie Card" Resnick
 
 P.S. - The kid also suggested we "corner the market" on another player. Clearly, I need to watch my business conversations around him. 

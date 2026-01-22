@@ -71,7 +71,7 @@ BUT this email is getting long (and remember I promised you short ones), so I'll
 Watch out for it. The subject will be, "If email isn't about getting more subscribers...?"
 
 Speak tomorrow,
-- Jason "Evergreen" Resnick
+- YOURNAME "Evergreen" Resnick
 
 
 P.S. Hit reply with the secret word and get a something back that'll help your emails get delivered and opened.
@@ -136,7 +136,7 @@ So, what’s next?
 **[​Mind taking 30 seconds and share a little bit about yourself?](https://nurturekit.co/tell-me-about-yourself)**​ (as a bonus you'll see a funny video too 🤣)
 Tomorrow, I will share the "Personal Shopper" mentality to get better conversions from your email list (even if it's small).
 
-- Jason "Do It Differently" Resnick
+- YOURNAME "Do It Differently" Resnick
 
 
 P.S. It really does mean the world that you're here, and I'd love to know **what do you sell?** Hit reply and let me know.
@@ -215,7 +215,7 @@ I'll tell you what that is tomorrow.
 It is controversial, though, and you're going to fight me on it (everyone does at first)... but hear me out, ok?
 Until tomorrow,
 
-- Jason "The Personal Shopper" Resnick
+- YOURNAME "The Personal Shopper" Resnick
 
 
 {% if subscriber.nk_list_size == null %}P.S. I'm really grateful you read my emails.
@@ -325,7 +325,7 @@ Now as for your gift, please think of the types of emotional triggers you believ
 
 If you reply with 3 of them, I'll send back some subject lines you can use.
 
-- Jason "Always Asking" Resnick
+- YOURNAME "Always Asking" Resnick
 
 
 {% if subscriber.nk_list_size == null %}​P.S. Now that you've heard what I'm about when it comes to email, ​[what are you up to?](https://nurturekit.co/tell-me-about-yourself)​{% endif %}

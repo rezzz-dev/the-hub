@@ -30,6 +30,6 @@ Try it tomorrow morning. Pick your ONE thing before you touch your phone.
 
 Your future self (and your kid who needs math help) will thank you.
 
-Jason "One Thing" Resnick
+YOURNAME "One Thing" Resnick
 
 P.S. - What's your ONE thing for tomorrow? Hit reply and tell me. I actually read these. 

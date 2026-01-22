@@ -12,7 +12,7 @@ This is a content management and publishing system for multi-platform content cr
 **ALWAYS START HERE**: Run `pwd` to identify current client directory and load appropriate rules.
 
 ```bash
-pwd  # Identifies current client context (Jason/, jaycampbell.com/, etc.)
+pwd  # Identifies current client context (YOURNAME/, jaycampbell.com/, etc.)
 ```
 
 ### Content Publishing Tracking
@@ -104,7 +104,7 @@ Examples:
 - **PRODUCT PRIORITY**: Reference client-specific products and positioning only
 
 ### Content Organization
-- **Client workspaces**: Each person/brand has their own folder (`Jason/`, `jaycampbell.com/`, `Client-Template/`, etc.)
+- **Client workspaces**: Each person/brand has their own folder (`YOURNAME/`, `jaycampbell.com/`, `Client-Template/`, etc.)
 - **Draft system**: Content starts in `/drafts/` organized by platform (linkedin/, twitter/, newsletters/, etc.)
 - **Published tracking**: Completed content moves to `/content/` with performance data
 - **Layered rule system**: Global rules + client-specific overrides

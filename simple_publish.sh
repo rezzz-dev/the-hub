@@ -26,28 +26,28 @@ echo "🔄 Syncing file system..."
 sync
 
 # Create directories
-mkdir -p "Jason/content/$PLATFORM/posted"
-mkdir -p "Jason/content/performance-tracking"
+mkdir -p "YOURNAME/content/$PLATFORM/posted"
+mkdir -p "YOURNAME/content/performance-tracking"
 
 # Find source file - try original format first, then fall back to -social suffix
-SOURCE_FILE="Jason/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC.md"
+SOURCE_FILE="YOURNAME/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC.md"
 
 if [ ! -f "$SOURCE_FILE" ]; then
     # Try with -social suffix for backward compatibility
-    SOURCE_FILE="Jason/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC-social.md"
+    SOURCE_FILE="YOURNAME/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC-social.md"
     if [ ! -f "$SOURCE_FILE" ]; then
         echo "❌ Source file not found. Tried:"
-        echo "  - Jason/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC.md"
-        echo "  - Jason/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC-social.md"
+        echo "  - YOURNAME/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC.md"
+        echo "  - YOURNAME/drafts/$PLATFORM/$DATE-$CONTENT_TOPIC-social.md"
         echo ""
         echo "Available files:"
-        ls -la "Jason/drafts/$PLATFORM/" 2>/dev/null
+        ls -la "YOURNAME/drafts/$PLATFORM/" 2>/dev/null
         exit 1
     fi
 fi
 
 # Create published file name
-PUBLISHED_FILE="Jason/content/$PLATFORM/posted/$DATE-$TRIGGER-$CONTENT_TOPIC.md"
+PUBLISHED_FILE="YOURNAME/content/$PLATFORM/posted/$DATE-$TRIGGER-$CONTENT_TOPIC.md"
 
 # Simply copy the entire source file and add metadata header
 echo "📄 Publishing $TRIGGER version from $SOURCE_FILE..."
@@ -91,7 +91,7 @@ EOF
 echo "✅ Published post saved to: $PUBLISHED_FILE"
 
 # Add to tracking log
-TRACKING_FILE="Jason/content/performance-tracking/published-posts.log"
+TRACKING_FILE="YOURNAME/content/performance-tracking/published-posts.log"
 echo "$DATE,$PLATFORM,$TRIGGER,$CONTENT_TOPIC,$ENGAGEMENT_NOTES" >> "$TRACKING_FILE"
 
 echo ""

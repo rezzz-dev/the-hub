@@ -15,7 +15,7 @@ cd your-business-name
 
 ```bash
 # Rename the template to your business name
-mv YourName/ jason/  # Replace with your actual name
+mv YourName/ YOURNAME/  # Replace with your actual name
 mv client-template/ client-template/  # Keep as template for clients
 
 # Your final structure will be:

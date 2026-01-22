@@ -72,4 +72,4 @@ config/secrets.json
 *.bak
 
 # Draft files that are work-in-progress (uncomment if you want to ignore)
-# Jason/drafts/wip/ 
+# YOURNAME/drafts/wip/ 

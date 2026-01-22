@@ -9,7 +9,7 @@ alwaysApply: true
 Content is organized by platform in separate directories:
 
 ```
-Jason/drafts/
+YOURNAME/drafts/
 ├── linkedin/          # LinkedIn-specific posts
 ├── twitter/           # X/Twitter posts  
 ├── bluesky/           # Bluesky posts
@@ -128,7 +128,7 @@ Hey{% if subscriber.first_name != null %} {{ subscriber.first_name | downcase | 
 
 [Product mention if relevant]
 
-- Jason "[Playful Middle Name]" Resnick
+- YOURNAME "[Playful Middle Name]" Resnick
 
 P.S. [Additional thought or softer CTA]
 ```
