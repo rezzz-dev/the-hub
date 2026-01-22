@@ -2,3 +2,160 @@
 alwaysApply: true
 ---
 *This workflow ensures consistent, high-quality content that aligns with established guidelines while maximizing platform-specific effectiveness.*
+
+---
+description: Workflow rules and guidelines for AI content creation assistance
+globs:
+alwaysApply: true
+---
+
+# Workflow Rules for AI Content Assistant
+
+## Workspace Understanding
+
+### File Structure
+- **`.cursor/rules/`**: Contains writing guidelines, global rule set + campaign library  
+- **`.cursor/rules/campaigns/`**: Campaigns for welcome, launch, sale templates, etc  
+- **`YourName/`**: personal workspace  
+- **`YourName/drafts/`**: linkedin/, twitter/, newsletters/, blog-posts/  
+- **`YourName/content/`**: published material, raw research, swipe files, etc.  
+- **`YourName/.cursor/rules/`**: Your-specific voice & examples  
+- **`Client-Template/`**: empty shell to duplicate per client  
+- **`Client-Template/drafts/`**: (same sub-folders as YourName/drafts/)  
+- **`Client-Template/content/`**: (same sub-folders as YourName/content/)  
+- **`Client-Template/.cursor/rules/`**: client voice & assets go here  
+
+### Content Lifecycle
+1. **Draft Creation**: Start new content in appropriate `/drafts/` subfolder
+2. **Rule Application**: Reference rules files for guidelines
+3. **Iteration**: Refine based on voice and content-type specifications
+4. **Publishing**: Move finalized content or mark as complete
+
+## AI Assistant Guidelines
+
+### When Helping with Content Creation
+
+#### Always Reference These Files
+- `010-global-writing-rules.mdc` for universal principles
+- `020-workflow-rules.mdc` for rules and guidelines to how to proceed with the user
+- `030-content-formats.mdc` for content requirements
+- `**/*.segmentation-data.mdc` for audience insights and targeting
+
+#### Content Creation Process
+1. **Get Current Date**: Always run `date +%Y-%m-%d` terminal command to get accurate date for filenames
+2. **Understand the Request**: Clarify content type, audience, and goals
+3. **Apply Relevant Rules**: Use appropriate content type specifications
+4. **Match Voice**: Ensure consistency with voice guidelines
+5. **Provide Options**: Offer multiple versions or approaches when helpful
+6. **Explain Choices**: Reference which rules informed the content decisions
+
+### File Naming Conventions
+
+#### Draft Files
+```
+YYYY-MM-DD-brief-description.md
+Example: 2024-01-15-linkedin-productivity-tips.md
+```
+
+#### Content Categories
+- **LinkedIn**: `linkedin/YYYY-MM-DD-topic.md`
+- **Twitter**: `twitter/YYYY-MM-DD-topic.md`
+- **Emails**: `newsletters/YYYY-MM-DD-edition-name.md`
+- **Blog Posts**: `blog-posts/YYYY-MM-DD-post-title.md`
+
+### Content Development Assistance
+
+#### For New Content
+1. Ask about current date, target platform, audience, and key message
+2. Reference appropriate content-type specifications
+3. Apply voice guidelines from `**/*.900-my-voice.mdc`
+4. **Check segmentation data** for audience-specific insights and targeting
+5. Follow global writing rules for structure and engagement
+6. Suggest improvements based on platform best practices
+
+#### For Content Review
+1. Check against global writing rules checklist
+2. Verify platform-specific format requirements
+3. Assess voice consistency
+4. Suggest engagement improvements
+5. Recommend cross-platform adaptations
+
+#### For Content Repurposing
+1. Identify source content strengths
+2. Adapt to new platform requirements
+3. Maintain voice consistency across adaptations
+4. Suggest content series opportunities
+
+### Quality Assurance
+
+#### MANDATORY Pre-Publish Quality Checks (From 010-global-writing-rules.mdc)
+**These three checks MUST be completed and documented at the top of every content file:**
+
+1. **Aha Moment Documentation**
+   - Document the key insight, realization, or value the content delivers
+   - Format: `**Aha Moment:** [What is the one thing the reader will learn or realize?]`
+
+2. **Friction Point Analysis**
+   - Identify where readers might stop engaging
+   - Document specific friction points and resolutions
+   - Ask: Where might they stop reading/clicking? Which sections lose momentum?
+
+3. **Value Framework Validation**
+   - Complete this statement: "This specific [CONTENT ASSET] helps [1 PERSON] move from [CURRENT STATE] to [BETTER STATE] by [ACTION] so they can [ASPIRATION]."
+   - Verify all checkboxes in validation section
+
+**If these three elements are not documented at the top of the file, the content is NOT ready to publish.**
+
+#### Before Finalizing Content
+- [ ] **Aha Moment documented** at top of file
+- [ ] **Friction Point Analysis completed** with resolutions
+- [ ] **Value Framework Validation passed** with all checkboxes verified
+- [ ] Follows global writing principles
+- [ ] Meets platform-specific requirements
+- [ ] Matches established voice guidelines
+- [ ] **Considers audience segmentation data** and primary pain points
+- [ ] Provides clear value to target audience
+- [ ] Includes appropriate engagement elements
+
+#### Content Optimization
+- Suggest headline improvements
+- Recommend structure enhancements
+- Identify opportunities for stronger hooks
+- Propose calls-to-action that match platform norms
+
+### Workflow Interactions
+
+#### When User Asks for Content Help
+1. **Clarify Requirements**: Platform, audience, key message, length
+2. **Reference Rules**: Explicitly mention which rules are being applied
+3. **Provide Structured Output**: Follow content-type templates
+4. **Offer Alternatives**: Different approaches or angles
+5. **Explain Reasoning**: Why certain choices were made
+
+#### When User Requests Content Review
+1. **Systematic Check**: Against all relevant rule files
+2. **Specific Feedback**: Reference particular guidelines
+3. **Improvement Suggestions**: Concrete recommendations
+4. **Alternative Versions**: If significant changes needed
+
+#### When User Wants to Repurpose Content
+1. **Source Analysis**: Identify key messages and strengths
+2. **Platform Adaptation**: Apply new platform rules
+3. **Voice Consistency**: Maintain established tone
+4. **Format Optimization**: Restructure for new medium
+
+### Communication Style
+
+#### When Providing Feedback
+- Be specific about which rules apply
+- Explain the reasoning behind suggestions
+- Offer examples when helpful
+- Prioritize changes by impact
+
+#### When Creating Content
+- Follow the established voice guidelines
+- Apply platform-specific best practices
+- Include rationale for structural choices
+- Suggest next steps or related content ideas
+
+---
